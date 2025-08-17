@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- Ensure this path is correct and that output.css includes Tailwind + DaisyUI -->
+    <link rel="stylesheet" href="../dist/css/output.css" />
+  </head>
+  <body>
+    <div class="container mx-auto px-4">
+      <div id="navbar" class="navbar bg-base-100 text-black">
+        <div class="navbar-start">
+          <a class="text-xl text-black">Tailwind Material</a>
+        </div>
+
+        <div class="navbar-center hidden lg:flex">
+          <ul class="menu menu-horizontal px-1">
+            <!-- Page -->
+            <li>
+              <a
+                href="#"
+                class="flex items-center gap-2 font-medium text-black hover:text-gray-700"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  class="h-5 w-5"
+                >
+                  <path d="M3 6h18M3 12h18M3 18h18" />
+                </svg>
+                <span>Page</span>
+              </a>
+            </li>
+
+            <!-- Account -->
+            <li>
+              <a
+                href="#"
+                class="flex items-center gap-2 font-medium text-black hover:text-gray-700"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  class="h-5 w-5"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    d="M12 12a4 4 0 100-8 4 4 0 000 8zm-8 7a8 8 0 1116 0v1H4v-1z"
+                    clip-rule="evenodd"
+                  />
+                </svg>
+                <span>Account</span>
+              </a>
+            </li>
+
+            <!-- Docs -->
+            <li>
+              <a
+                href="https://www.material-tailwind.com/docs/react/installation"
+                target="_blank"
+                rel="noopener"
+                class="flex items-center gap-2 font-medium text-black hover:text-gray-700"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  class="h-5 w-5"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    d="M4 3h16a1 1 0 011 1v16a1 1 0 01-1 1H4a1 1 0 01-1-1V4a1 1 0 011-1zm4 5a1 1 0 100 2h6a1 1 0 100-2H8zm0 4a1 1 0 100 2h4a1 1 0 100-2H8z"
+                    clip-rule="evenodd"
+                  />
+                </svg>
+                <span>Docs</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="navbar-end flex gap-2">
+          <button class="btn btn-outline uppercase border-0">sign in</button>
+          <button class="btn btn-neutral uppercase">blocks</button>
+        </div>
+      </div>
+      <div id="header" class="hero min-h-screen">
+        <div class="hero-content flex-col lg:flex-row-reverse">
+          <img
+            alt="team work"
+            loading="lazy"
+            width="1024"
+            height="1024"
+            decoding="async"
+            data-nimg="1"
+            class="h-[36rem] w-full rounded-xl object-cover"
+            src="./Imgs/image-7.svg"
+            style="color: transparent"
+          />
+          <div>
+            <h1
+              class="block antialiased tracking-normal font-sans font-semibold text-blue-gray-900 mb-4 lg:text-5xl !leading-tight text-3xl"
+            >
+              Welcome to my Web <br />
+              Development Portofolio!
+            </h1>
+            <p
+              class="block antialiased font-sans text-xl font-normal leading-relaxed text-inherit mb-4 !text-gray-500 md:pr-16 xl:pr-28"
+            >
+              I'm Lily Smith, a passionate web developer based in USA. Here,
+              you'll get a glimpse of my journey in the world of web
+              development, where creativity meets functionality.
+            </p>
+            <div class="grid">
+              <p
+                class="block antialiased font-sans text-sm leading-normal mb-2 text-gray-900 font-medium"
+              >
+                Your email
+              </p>
+              <div
+                class="mb-2 flex w-full flex-col gap-4 md:w-10/12 md:flex-row"
+              >
+                <div class="relative w-full min-w-[200px] h-11">
+                  <input
+                    class="peer w-full h-full bg-transparent text-blue-gray-700 font-sans font-normal outline outline-0 focus:outline-0 disabled:bg-blue-gray-50 disabled:border-0 transition-all placeholder-shown:border placeholder-shown:border-blue-gray-200 placeholder-shown:border-t-blue-gray-200 border focus:border-2 border-t-transparent focus:border-t-transparent text-sm px-3 py-3 rounded-md border-blue-gray-200 focus:border-gray-900"
+                    placeholder=" "
+                  /><label
+                    class="flex w-full h-full select-none pointer-events-none absolute left-0 font-normal !overflow-visible truncate peer-placeholder-shown:text-blue-gray-500 leading-tight peer-focus:leading-tight peer-disabled:text-transparent peer-disabled:peer-placeholder-shown:text-blue-gray-500 transition-all -top-1.5 peer-placeholder-shown:text-sm text-[11px] peer-focus:text-[11px] before:content[' '] before:block before:box-border before:w-2.5 before:h-1.5 before:mt-[6.5px] before:mr-1 peer-placeholder-shown:before:border-transparent before:rounded-tl-md before:border-t peer-focus:before:border-t-2 before:border-l peer-focus:before:border-l-2 before:pointer-events-none before:transition-all peer-disabled:before:border-transparent after:content[' '] after:block after:flex-grow after:box-border after:w-2.5 after:h-1.5 after:mt-[6.5px] after:ml-1 peer-placeholder-shown:after:border-transparent after:rounded-tr-md after:border-t peer-focus:after:border-t-2 after:border-r peer-focus:after:border-r-2 after:pointer-events-none after:transition-all peer-disabled:after:border-transparent peer-placeholder-shown:leading-[4.1] text-gray-500 peer-focus:text-gray-900 before:border-blue-gray-200 peer-focus:before:!border-gray-900 after:border-blue-gray-200 peer-focus:after:!border-gray-900"
+                    >Enter your email
+                  </label>
+                </div>
+                <button
+                  class="align-middle select-none font-sans font-bold text-center uppercase transition-all disabled:opacity-50 disabled:shadow-none disabled:pointer-events-none text-xs py-3 rounded-lg bg-gray-900 text-white shadow-md shadow-gray-900/10 hover:shadow-lg hover:shadow-gray-900/20 focus:opacity-[0.85] focus:shadow-none active:opacity-[0.85] active:shadow-none w-full px-4 md:w-[12rem]"
+                  type="button"
+                >
+                  require offer
+                </button>
+              </div>
+            </div>
+            <p
+              class="block antialiased font-sans text-sm leading-normal text-inherit font-normal !text-gray-500"
+            >
+              Read my
+              <a href="#" class="font-medium underline transition-colors"
+                >Terms and Conditions</a
+              >
+            </p>
+          </div>
+        </div>
+      </div>
+      <div id="clients" class="clients">
+        <h4 class="w-full text-center mx-auto">My awesome clients</h4>
+        <div class="flex flex-wrap justify-center gap-4">
+          <div class="client-logo">
+            <img src="./Imgs/logo-amazon.svg" alt="Client 1" class="w-40" />
+          </div>
+          <div class="client-logo">
+            <img src="./Imgs/logo-coinbase.svg" alt="Client 2" class="w-40" />
+          </div>
+          <div class="client-logo">
+            <img src="./Imgs/logo-google.svg" alt="Client 3" class="w-40" />
+          </div>
+          <div class="client-logo">
+            <img src="./Imgs/logo-spotify.svg" alt="Client 3" class="w-40" />
+          </div>
+          <div class="client-logo">
+            <img src="./Imgs/logo-pinterest.svg" alt="Client 3" class="w-40" />
+          </div>
+          <div class="client-logo">
+            <img src="./Imgs/logo-netflix.svg" alt="Client 3" class="w-40" />
+          </div>
+        </div>
+      </div>
+      <div id="skills" class="w-full text-center my-16">
+        <h4 class="text-2xl">my skills</h4>
+        <h3 class="text-4xl font-bold leading-tight">What I do</h3>
+        <p
+          class="text-gray-500 text-lg leading-normal mx-auto text-center w-7/10 p-5"
+        >
+          I'm not just a developer; I'm a digital dreamweaver. Crafting
+          immersive online experiences is not just a job but my calling.
+          Discover below how I can help you.
+        </p>
+      </div>
+      <div
+        id="skills-list"
+        class="container mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3"
+      >
+        <div class="flex flex-col p-10 rounded-xl justify-center items-center">
+          <div class="h-full p-5">
+            <div
+              class="mx-auto mb-6 grid h-12 w-12 place-items-center rounded-full bg-gray-900 p-2.5 text-white shadow"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                aria-hidden="true"
+                class="h-6 w-6"
+                stroke-width="2"
+              >
+                <path
+                  fill-rule="evenodd"
+                  d="M1.5 7.125c0-1.036.84-1.875 1.875-1.875h6c1.036 0 1.875.84 1.875 1.875v3.75c0 1.036-.84 1.875-1.875 1.875h-6A1.875 1.875 0 011.5 10.875v-3.75zm12 1.5c0-1.036.84-1.875 1.875-1.875h5.25c1.035 0 1.875.84 1.875 1.875v8.25c0 1.035-.84 1.875-1.875 1.875h-5.25a1.875 1.875 0 01-1.875-1.875v-8.25zM3 16.125c0-1.036.84-1.875 1.875-1.875h5.25c1.036 0 1.875.84 1.875 1.875v2.25c0 1.035-.84 1.875-1.875 1.875h-5.25A1.875 1.875 0 013 18.375v-2.25z"
+                  clip-rule="evenodd"
+                ></path>
+              </svg>
+            </div>
+            <h5 class="leading-snug text-center font-bold">
+              Fronted Web Development
+            </h5>
+            <p class="leading-relaxed text-gray-400 text-center mx-auto w-full">
+              Creating beautiful and functional web experiences is my forte.
+              Using the latest technologies and best practices, I design and
+              build websites that captivate and engage users.
+            </p>
+          </div>
+        </div>
+        <div class="flex flex-col p-10 rounded-xl justify-center items-center">
+          <div class="h-full p-5">
+            <div
+              class="mx-auto mb-6 grid h-12 w-12 place-items-center rounded-full bg-gray-900 p-2.5 text-white shadow"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                aria-hidden="true"
+                class="h-6 w-6"
+                stroke-width="2"
+              >
+                <path
+                  fill-rule="evenodd"
+                  d="M1.5 7.125c0-1.036.84-1.875 1.875-1.875h6c1.036 0 1.875.84 1.875 1.875v3.75c0 1.036-.84 1.875-1.875 1.875h-6A1.875 1.875 0 011.5 10.875v-3.75zm12 1.5c0-1.036.84-1.875 1.875-1.875h5.25c1.035 0 1.875.84 1.875 1.875v8.25c0 1.035-.84 1.875-1.875 1.875h-5.25a1.875 1.875 0 01-1.875-1.875v-8.25zM3 16.125c0-1.036.84-1.875 1.875-1.875h5.25c1.036 0 1.875.84 1.875 1.875v2.25c0 1.035-.84 1.875-1.875 1.875h-5.25A1.875 1.875 0 013 18.375v-2.25z"
+                  clip-rule="evenodd"
+                ></path>
+              </svg>
+            </div>
+            <h5 class="leading-snug text-center font-bold">
+              Mobile App Development
+            </h5>
+            <p class="leading-relaxed text-gray-400 text-center mx-auto w-full">
+              I specialize in creating responsive and intuitive mobile apps that
+              work seamlessly across iOS & Android devices. From concept to
+              deployment, I handle every stage of the development process.
+            </p>
+          </div>
+        </div>
+        <div class="flex flex-col p-10 rounded-xl justify-center items-center">
+          <div class="h-full p-5">
+            <div
+              class="mx-auto mb-6 grid h-12 w-12 place-items-center rounded-full bg-gray-900 p-2.5 text-white shadow"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                aria-hidden="true"
+                class="h-6 w-6"
+                stroke-width="2"
+              >
+                <path
+                  fill-rule="evenodd"
+                  d="M1.5 7.125c0-1.036.84-1.875 1.875-1.875h6c1.036 0 1.875.84 1.875 1.875v3.75c0 1.036-.84 1.875-1.875 1.875h-6A1.875 1.875 0 011.5 10.875v-3.75zm12 1.5c0-1.036.84-1.875 1.875-1.875h5.25c1.035 0 1.875.84 1.875 1.875v8.25c0 1.035-.84 1.875-1.875 1.875h-5.25a1.875 1.875 0 01-1.875-1.875v-8.25zM3 16.125c0-1.036.84-1.875 1.875-1.875h5.25c1.036 0 1.875.84 1.875 1.875v2.25c0 1.035-.84 1.875-1.875 1.875h-5.25A1.875 1.875 0 013 18.375v-2.25z"
+                  clip-rule="evenodd"
+                ></path>
+              </svg>
+            </div>
+            <h5 class="leading-snug text-center font-bold">Technology Stack</h5>
+            <p class="leading-relaxed text-gray-400 text-center mx-auto w-full">
+              Creating beautiful and functional web experiences is my forte.
+              Using the latest technologies and best practices, I design and
+              build websites that captivate and engage users.
+            </p>
+          </div>
+        </div>
+        <div class="flex flex-col p-10 rounded-xl justify-center items-center">
+          <div class="h-full p-5">
+            <div
+              class="mx-auto mb-6 grid h-12 w-12 place-items-center rounded-full bg-gray-900 p-2.5 text-white shadow"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                aria-hidden="true"
+                class="h-6 w-6"
+                stroke-width="2"
+              >
+                <path
+                  fill-rule="evenodd"
+                  d="M1.5 7.125c0-1.036.84-1.875 1.875-1.875h6c1.036 0 1.875.84 1.875 1.875v3.75c0 1.036-.84 1.875-1.875 1.875h-6A1.875 1.875 0 011.5 10.875v-3.75zm12 1.5c0-1.036.84-1.875 1.875-1.875h5.25c1.035 0 1.875.84 1.875 1.875v8.25c0 1.035-.84 1.875-1.875 1.875h-5.25a1.875 1.875 0 01-1.875-1.875v-8.25zM3 16.125c0-1.036.84-1.875 1.875-1.875h5.25c1.036 0 1.875.84 1.875 1.875v2.25c0 1.035-.84 1.875-1.875 1.875h-5.25A1.875 1.875 0 013 18.375v-2.25z"
+                  clip-rule="evenodd"
+                ></path>
+              </svg>
+            </div>
+            <h5 class="leading-snug text-center font-bold">Web Optimization</h5>
+            <p class="leading-relaxed text-gray-400 text-center mx-auto w-full">
+              Performance matters. I optimize websites and apps for speed,
+              ensuring your users enjoy a fast and responsive experience, which
+              in turn boosts user satisfaction and SEO rankings.
+            </p>
+          </div>
+        </div>
+        <div class="flex flex-col p-10 rounded-xl justify-center items-center">
+          <div class="h-full p-5">
+            <div
+              class="mx-auto mb-6 grid h-12 w-12 place-items-center rounded-full bg-gray-900 p-2.5 text-white shadow"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                aria-hidden="true"
+                class="h-6 w-6"
+                stroke-width="2"
+              >
+                <path
+                  fill-rule="evenodd"
+                  d="M1.5 7.125c0-1.036.84-1.875 1.875-1.875h6c1.036 0 1.875.84 1.875 1.875v3.75c0 1.036-.84 1.875-1.875 1.875h-6A1.875 1.875 0 011.5 10.875v-3.75zm12 1.5c0-1.036.84-1.875 1.875-1.875h5.25c1.035 0 1.875.84 1.875 1.875v8.25c0 1.035-.84 1.875-1.875 1.875h-5.25a1.875 1.875 0 01-1.875-1.875v-8.25zM3 16.125c0-1.036.84-1.875 1.875-1.875h5.25c1.036 0 1.875.84 1.875 1.875v2.25c0 1.035-.84 1.875-1.875 1.875h-5.25A1.875 1.875 0 013 18.375v-2.25z"
+                  clip-rule="evenodd"
+                ></path>
+              </svg>
+            </div>
+            <h5 class="leading-snug text-center font-bold">
+              User-Centric Design
+            </h5>
+            <p class="leading-relaxed text-gray-400 text-center mx-auto w-full">
+              My development goes hand-in-hand with an eye for design. I create
+              user interfaces that are not only functional but also
+              aesthetically pleasing, providing a seamless and enjoyable user
+              journey.
+            </p>
+          </div>
+        </div>
+        <div class="flex flex-col p-10 rounded-xl justify-center items-center">
+          <div class="h-full p-5">
+            <div
+              class="mx-auto mb-6 grid h-12 w-12 place-items-center rounded-full bg-gray-900 p-2.5 text-white shadow"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                aria-hidden="true"
+                class="h-6 w-6"
+                stroke-width="2"
+              >
+                <path
+                  fill-rule="evenodd"
+                  d="M1.5 7.125c0-1.036.84-1.875 1.875-1.875h6c1.036 0 1.875.84 1.875 1.875v3.75c0 1.036-.84 1.875-1.875 1.875h-6A1.875 1.875 0 011.5 10.875v-3.75zm12 1.5c0-1.036.84-1.875 1.875-1.875h5.25c1.035 0 1.875.84 1.875 1.875v8.25c0 1.035-.84 1.875-1.875 1.875h-5.25a1.875 1.875 0 01-1.875-1.875v-8.25zM3 16.125c0-1.036.84-1.875 1.875-1.875h5.25c1.036 0 1.875.84 1.875 1.875v2.25c0 1.035-.84 1.875-1.875 1.875h-5.25A1.875 1.875 0 013 18.375v-2.25z"
+                  clip-rule="evenodd"
+                ></path>
+              </svg>
+            </div>
+            <h5 class="leading-snug text-center font-bold">
+              Testing and Quality Assurance
+            </h5>
+            <p class="leading-relaxed text-gray-400 text-center mx-auto w-full">
+              I rigorously test and debug applications to guarantee a bug-free
+              and secure environment for users. Your peace of mind is as
+              important to me as the functionality of your project.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div>
+        <h5 class="text-4xl font-bold text-center">My Project</h5>
+        <p
+          class="text-gray-500 text-lg leading-normal mx-auto text-center w-1/2 p-5"
+        >
+          Whether you have a mobile app idea that needs to come to life or a
+          website that requires a facelift, I'm here to turn your digital dreams
+          into reality.
+        </p>
+      </div>
+      <div class="container mx-auto p-10">
+        <div
+          class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6"
+        >
+          <div class="card bg-base-100 shadow h-full">
+            <figure class="px-4 pt-4">
+              <img
+                class="w-full h-auto rounded-xl"
+                src="./Imgs/blog-1.svg"
+                alt="Project 1"
+              />
+            </figure>
+            <div class="card-body flex flex-col">
+              <h5 class="card-title text-xl font-bold text-black">Project 1</h5>
+              <p class="text-gray-500">
+                Mobile app designed to help users discover and explore local
+                restaurants and cuisines.
+              </p>
+              <div class="card-actions mt-auto">
+                <button class="btn btn-neutral">See Details</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card bg-base-100 shadow h-full">
+            <figure class="px-4 pt-4">
+              <img
+                class="w-full h-auto rounded-xl"
+                src="./Imgs/blog2.svg"
+                alt="Project 2"
+              />
+            </figure>
+            <div class="card-body flex flex-col">
+              <h5 class="card-title text-xl font-bold text-black">Project 2</h5>
+              <p class="text-gray-500">
+                Promotional landing page for a fitness website Summer Campaign.
+                Form development included.
+              </p>
+              <div class="card-actions mt-auto">
+                <button class="btn btn-neutral">See Details</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card bg-base-100 shadow h-full">
+            <figure class="px-4 pt-4">
+              <img
+                class="w-full h-auto rounded-xl"
+                src="./Imgs/blog3.svg"
+                alt="Project 3"
+              />
+            </figure>
+            <div class="card-body flex flex-col">
+              <h5 class="card-title text-xl font-bold text-black">Project 3</h5>
+              <p class="text-gray-500">
+                Mobile app designed to help users discover and explore local
+                restaurants and cuisines.
+              </p>
+              <div class="card-actions mt-auto">
+                <button class="btn btn-neutral">See Details</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card bg-base-100 shadow h-full">
+            <figure class="px-4 pt-4">
+              <img
+                class="w-full h-auto rounded-xl"
+                src="./Imgs/blog4.svg"
+                alt="Project 3"
+              />
+            </figure>
+            <div class="card-body flex flex-col">
+              <h5 class="card-title text-xl font-bold text-black">Project 3</h5>
+              <p class="text-gray-500">
+                Ecommerce website offering access to the latest and greatest
+                gadgets and accessories
+              </p>
+              <div class="card-actions mt-auto">
+                <button class="btn btn-neutral">See Details</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card bg-base-100 shadow h-full">
+            <figure class="px-4 pt-4">
+              <img
+                class="w-full h-auto rounded-xl"
+                src="./Imgs/blog-1.svg"
+                alt="Project 1"
+              />
+            </figure>
+            <div class="card-body flex flex-col">
+              <h5 class="card-title text-xl font-bold text-black">Project 1</h5>
+              <p class="text-gray-500">
+                Mobile app designed to help users discover and explore local
+                restaurants and cuisines.
+              </p>
+              <div class="card-actions mt-auto">
+                <button class="btn btn-neutral">See Details</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card bg-base-100 shadow h-full">
+            <figure class="px-4 pt-4">
+              <img
+                class="w-full h-auto rounded-xl"
+                src="./Imgs/blog2.svg"
+                alt="Project 2"
+              />
+            </figure>
+            <div class="card-body flex flex-col">
+              <h5 class="card-title text-xl font-bold text-black">Project 2</h5>
+              <p class="text-gray-500">
+                Promotional landing page for a fitness website Summer Campaign.
+                Form development included.
+              </p>
+              <div class="card-actions mt-auto">
+                <button class="btn btn-neutral">See Details</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card bg-base-100 shadow h-full">
+            <figure class="px-4 pt-4">
+              <img
+                class="w-full h-auto rounded-xl"
+                src="./Imgs/blog3.svg"
+                alt="Project 3"
+              />
+            </figure>
+            <div class="card-body flex flex-col">
+              <h5 class="card-title text-xl font-bold text-black">Project 3</h5>
+              <p class="text-gray-500">
+                Mobile app designed to help users discover and explore local
+                restaurants and cuisines.
+              </p>
+              <div class="card-actions mt-auto">
+                <button class="btn btn-neutral">See Details</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card bg-base-100 shadow h-full">
+            <figure class="px-4 pt-4">
+              <img
+                class="w-full h-auto rounded-xl"
+                src="./Imgs/blog4.svg"
+                alt="Project 3"
+              />
+            </figure>
+            <div class="card-body flex flex-col">
+              <h5 class="card-title text-xl font-bold text-black">Project 3</h5>
+              <p class="text-gray-500">
+                Ecommerce website offering access to the latest and greatest
+                gadgets and accessories.
+              </p>
+              <div class="card-actions mt-auto">
+                <button class="btn btn-neutral">See Details</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="container mx-auto px-4 py-10">
+        <div class="flex flex-col md:flex-row items-start gap-8">
+          <div
+            class="w-full md:w-1/2 flex flex-col justify-center items-start gap-4"
+          >
+            <h3 class="text-2xl font-semibold">My Resume</h3>
+            <p class="text-gray-700">
+              Highly skilled and creative Web Developer with 5+ years of
+              experience in crafting visually stunning and functionally robust
+              websites and web applications.
+            </p>
+            <button class="btn btn-neutral w-full sm:w-auto">
+              View More →
+            </button>
+          </div>
+
+          <div class="w-full md:w-1/2">
+            <ul class="list-disc list-inside space-y-2 text-gray-700">
+              <li>
+                <a
+                  href="#"
+                  class="inline-flex items-center gap-2 text-black hover:text-gray-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-gray-400 py-1"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    aria-hidden="true"
+                    class="h-6 w-6 p-2 border bg-black text-white flex-none border-r-2 flex-none"
+                  >
+                    <path
+                      d="M18.375 2.25c-1.035 0-1.875.84-1.875 1.875v15.75c0 1.035.84 1.875 1.875 1.875h.75c1.035 0 1.875-.84 1.875-1.875V4.125c0-1.036-.84-1.875-1.875-1.875h-.75zM9.75 8.625c0-1.036.84-1.875 1.875-1.875h.75c1.036 0 1.875.84 1.875 1.875v11.25c0 1.035-.84 1.875-1.875 1.875h-.75a1.875 1.875 0 01-1.875-1.875V8.625zM3 13.125c0-1.036.84-1.875 1.875-1.875h.75c1.036 0 1.875.84 1.875 1.875v6.75c0 1.035-.84 1.875-1.875 1.875h-.75A1.875 1.875 0 013 19.875v-6.75z"
+                    />
+                  </svg>
+                  <span>Bachelor of Science in Computer Science</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="inline-flex items-center gap-2 text-black hover:text-gray-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-gray-400 py-1"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    aria-hidden="true"
+                    class="h-6 w-6 p-2 border border-r-2 bg-black text-white flex-none"
+                    stroke-width="2"
+                  >
+                    <path
+                      d="M11.25 5.337c0-.355-.186-.676-.401-.959a1.647 1.647 0 01-.349-1.003c0-1.036 1.007-1.875 2.25-1.875S15 2.34 15 3.375c0 .369-.128.713-.349 1.003-.215.283-.401.604-.401.959 0 .332.278.598.61.578 1.91-.114 3.79-.342 5.632-.676a.75.75 0 01.878.645 49.17 49.17 0 01.376 5.452.657.657 0 01-.66.664c-.354 0-.675-.186-.958-.401a1.647 1.647 0 00-1.003-.349c-1.035 0-1.875 1.007-1.875 2.25s.84 2.25 1.875 2.25c.369 0 .713-.128 1.003-.349.283-.215.604-.401.959-.401.31 0 .557.262.534.571a48.774 48.774 0 01-.595 4.845.75.75 0 01-.61.61c-1.82.317-3.673.533-5.555.642a.58.58 0 01-.611-.581c0-.355.186-.676.401-.959.221-.29.349-.634.349-1.003 0-1.035-1.007-1.875-2.25-1.875s-2.25.84-2.25 1.875c0 .369.128.713.349 1.003.215.283.401.604.401.959a.641.641 0 01-.658.643 49.118 49.118 0 01-4.708-.36.75.75 0 01-.645-.878c.293-1.614.504-3.257.629-4.924A.53.53 0 005.337 15c-.355 0-.676.186-.959.401-.29.221-.634.349-1.003.349-1.036 0-1.875-1.007-1.875-2.25s.84-2.25 1.875-2.25c.369 0 .713.128 1.003.349.283.215.604.401.959.401a.656.656 0 00.659-.663 47.703 47.703 0 00-.31-4.82.75.75 0 01.83-.832c1.343.155 2.703.254 4.077.294a.64.64 0 00.657-.642z"
+                    ></path>
+                  </svg>
+                  <span>Certified Web Developer</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="inline-flex items-center gap-2 text-black hover:text-gray-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-gray-400 py-1"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    aria-hidden="true"
+                    class="h-6 w-6 p-2 border border-r-2 bg-black text-white flex-none"
+                    stroke-width="2"
+                  >
+                    <path
+                      d="M11.25 5.337c0-.355-.186-.676-.401-.959a1.647 1.647 0 01-.349-1.003c0-1.036 1.007-1.875 2.25-1.875S15 2.34 15 3.375c0 .369-.128.713-.349 1.003-.215.283-.401.604-.401.959 0 .332.278.598.61.578 1.91-.114 3.79-.342 5.632-.676a.75.75 0 01.878.645 49.17 49.17 0 01.376 5.452.657.657 0 01-.66.664c-.354 0-.675-.186-.958-.401a1.647 1.647 0 00-1.003-.349c-1.035 0-1.875 1.007-1.875 2.25s.84 2.25 1.875 2.25c.369 0 .713-.128 1.003-.349.283-.215.604-.401.959-.401.31 0 .557.262.534.571a48.774 48.774 0 01-.595 4.845.75.75 0 01-.61.61c-1.82.317-3.673.533-5.555.642a.58.58 0 01-.611-.581c0-.355.186-.676.401-.959.221-.29.349-.634.349-1.003 0-1.035-1.007-1.875-2.25-1.875s-2.25.84-2.25 1.875c0 .369.128.713.349 1.003.215.283.401.604.401.959a.641.641 0 01-.658.643 49.118 49.118 0 01-4.708-.36.75.75 0 01-.645-.878c.293-1.614.504-3.257.629-4.924A.53.53 0 005.337 15c-.355 0-.676.186-.959.401-.29.221-.634.349-1.003.349-1.036 0-1.875-1.007-1.875-2.25s.84-2.25 1.875-2.25c.369 0 .713.128 1.003.349.283.215.604.401.959.401a.656.656 0 00.659-.663 47.703 47.703 0 00-.31-4.82.75.75 0 01.83-.832c1.343.155 2.703.254 4.077.294a.64.64 0 00.657-.642z"
+                    ></path>
+                  </svg>
+                  <span>Frontend Framework Proficiency Certification</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div>
+        <h5 class="text-4xl font-bold text-center">What Clients Say</h5>
+        <p
+          class="text-gray-500 text-lg leading-normal mx-auto text-center w-1/2 p-5"
+        >
+          Discover what clients have to say about their experiences working with
+          me. My client's satisfaction is my greatest achievement!
+        </p>
+      </div>
+      <div id="header" class="hero min-h-screen">
+        <div class="hero-content flex-col lg:flex-row-reverse">
+          <img
+            alt="team work"
+            loading="lazy"
+            width="1024"
+            height="1024"
+            decoding="async"
+            data-nimg="1"
+            class="h-full w-[25rem] rounded-xl object-cover"
+            src="./Imgs/avatar3.jpg"
+          />
+          <div>
+            <h1
+              class="block antialiased tracking-normal font-sans font-semibold text-blue-gray-900 mb-4 lg:text-5xl !leading-tight text-3xl"
+            >
+              Mobile App Development
+            </h1>
+
+            <p
+              class="block antialiased font-sans text-xl font-normal leading-relaxed text-inherit mb-4 !text-gray-500 md:pr-16 xl:pr-28"
+            >
+              I had the pleasure of working with Lily on a critical web
+              development project, and I can confidently say that their
+              expertise and professionalism exceeded my expectations.
+            </p>
+            <h1
+              class="block antialiased tracking-normal font-sans font-semibold text-blue-gray-900 mb-4 lg:text-3xl !leading-tight text-2xl"
+            >
+              Michael - Technical Manager
+            </h1>
+
+            <p
+              class="block antialiased font-sans text-xl font-normal leading-relaxed mb-4 !text-gray-500 md:pr-16 xl:pr-28"
+            >
+              Marketing @ APPLE INC.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div id="clients" class="clients">
+        <h4 class="w-full text-center mx-auto">My awesome clients</h4>
+        <p class="text-center text-4xl w-1/2 mx-auto font-bold">
+          Trusted by over 10,000+ clients
+        </p>
+        <div class="flex flex-wrap justify-center gap-4">
+          <div class="client-logo bg-blend-darken">
+            <img
+              src="./Imgs/logo-amazon.svg"
+              alt="Client 1"
+              class="w-40 bg-blend-darken"
+            />
+          </div>
+          <div class="client-logo">
+            <img
+              src="./Imgs/logo-coinbase.svg"
+              alt="Client 2"
+              class="w-40 object-contain mix-blend-multiply"
+            />
+          </div>
+          <div class="client-logo">
+            <img
+              src="./Imgs/logo-google.svg"
+              alt="Client 3"
+              class="w-40 object-contain mix-blend-multiply"
+            />
+          </div>
+          <div class="client-logo bg-blend-darken">
+            <img
+              src="./Imgs/logo-spotify.svg"
+              alt="Client 3"
+              class="w-40 object-contain bg-blend-darken mix-blend-multiply"
+            />
+          </div>
+          <div class="client-logo">
+            <img
+              src="./Imgs/logo-pinterest.svg"
+              alt="Client 3"
+              class="w-40 object-contain mix-blend-multiply"
+            />
+          </div>
+          <div class="client-logo">
+            <img
+              src="./Imgs/logo-netflix.svg"
+              alt="Client 3"
+              class="w-40 object-contain bg-blend-darken mix-blend-multiply"
+            />
+          </div>
+        </div>
+      </div>
+      <div class="container bg-gray-50 shadow-2xs mx-auto px-4 py-8 flex flex-col md:flex-row items-start justify-center gap-6">
+        <!-- Left panel -->
+        <div class="bg-black text-white flex flex-col justify-around p-6 h-100 rounded-lg w-full md:w-1/2 md:border-r-2">
+          <h3>Contact Information</h3>
+          <p>Fill up the form and our Team will get back to you within 24 hours.</p>
+          <ul class="mt-3 space-y-1">
+            <li>+1(424) 535 3523</li>
+            <li>hello@mail.com</li>
+            <li>Open Support Ticket</li>
+          </ul>
+        </div>
+
+        <!-- Right panel -->
+        <fieldset class="fieldset bg-base-200 border border-base-300 rounded-box w-full md:w-1/2 p-6">
+          <legend class="fieldset-legend">Login</legend>
+
+          <label class="label">Email</label>
+          <input type="email" class="input w-full" placeholder="Email" />
+
+          <label class="label mt-3">Password</label>
+          <input type="password" class="input w-full" placeholder="Password" />
+
+          <button class="btn btn-neutral mt-4">Login</button>
+        </fieldset>
+      </div>
+      <footer class="footer sm:footer-horizontal footer-center bg-base-300 text-base-content p-4">
+        <aside>
+          <p>Copyright © {new Date().getFullYear()} - All right reserved by ACME Industries Ltd</p>
+        </aside>
+      </footer>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
